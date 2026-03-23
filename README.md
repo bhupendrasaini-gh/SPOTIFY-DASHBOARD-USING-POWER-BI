@@ -50,10 +50,6 @@ Data Modeling & Relationships
 DAX Measure Development
 Data Visualization & Dashboard Design
 Analytical Thinking & Insight Generation
-📬 Contact
 
-For collaboration, feedback, or opportunities:
 
-📧 Email: 
-🔗 LinkedIn: your-linkedin-profile
-⭐ If you find this project valuable, consider giving it a star!
+
