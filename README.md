@@ -32,12 +32,6 @@ Trend patterns reveal short-lived peaks for many tracks
 📁 Spotify-Top-50-Analysis
 │── 📊 spotify.pbix              # Power BI Dashboard File
 
-
-│── 📁 data                      # Dataset (raw/processed
-
-
-
-
 │── 📸 assets                    # Dashboard screenshots / visuals
 <img width="1366" height="768" alt="Screenshot (3547)" src="https://github.com/user-attachments/assets/5dca7fc0-0f3f-45fa-9ce0-a6ceea8507f7" />
 
